@@ -24,9 +24,6 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Configurer Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Préparer le projet (décompression auto du ZIP)
         run: |
           if [ ! -f package.json ]; then
